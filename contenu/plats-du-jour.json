@@ -1,0 +1,25 @@
+{
+  "plats": [
+    {
+      "nom": "Bar de ligne, sauce vierge",
+      "description": "Pêché ce matin à Lorient. Légumes du marché, jus de cuisson au citron confit.",
+      "prix": 28,
+      "photo": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80",
+      "alt": "Filet de bar grillé sur lit de légumes"
+    },
+    {
+      "nom": "Plateau de fruits de mer",
+      "description": "Huîtres de Quiberon n°3, langoustines, bulots, crevettes roses. Pour 2 personnes.",
+      "prix": 58,
+      "photo": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80",
+      "alt": "Plateau de fruits de mer assortis"
+    },
+    {
+      "nom": "Tartare de saumon, avocat",
+      "description": "Saumon frais coupé au couteau, avocat, citron vert, huile de sésame.",
+      "prix": 22,
+      "photo": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=600&q=80",
+      "alt": "Tartare de saumon frais à l'avocat"
+    }
+  ]
+}

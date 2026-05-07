@@ -1,0 +1,432 @@
+/* =====================================================
+   LE PHARE DES RADES - Style Editorial / Magazine
+   Palette "Bistrot cosy" adaptée bord de mer
+   ===================================================== */
+
+:root {
+  --color-primary: #1A2A3A;       /* bleu profond bord de mer */
+  --color-accent: #C9A961;        /* laiton chaleureux */
+  --color-bg: #FAF7F2;            /* crème naturelle */
+  --color-text: #1A1A1A;
+  --color-muted: #6B6B6B;
+  --color-border: #E5DFD5;
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, sans-serif;
+
+  --container: 1240px;
+  --radius: 4px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =====================================================
+   TYPOGRAPHIE
+   ===================================================== */
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--color-primary);
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: clamp(2.5rem, 6vw, 5rem); }
+h2 { font-size: clamp(2rem, 4vw, 3.25rem); }
+h3 { font-size: 1.25rem; font-weight: 600; }
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 16px;
+}
+
+.lead {
+  font-size: 1.125rem;
+  color: var(--color-muted);
+  max-width: 600px;
+}
+
+/* =====================================================
+   HEADER
+   ===================================================== */
+.header {
+  position: sticky;
+  top: 0;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  z-index: 100;
+  padding: 20px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text);
+  position: relative;
+  padding: 4px 0;
+  transition: color 200ms;
+}
+
+.nav-link:hover { color: var(--color-accent); }
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--color-accent);
+}
+
+.phone-btn {
+  background: var(--color-primary);
+  color: white;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.phone-btn:hover {
+  background: var(--color-accent);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* =====================================================
+   HERO
+   ===================================================== */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 80vh;
+  align-items: center;
+}
+
+.hero-image {
+  height: 100%;
+  min-height: 600px;
+  background: linear-gradient(135deg, #1A2A3A 0%, #2D4A5F 100%);
+  background-image: url('https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200&q=80');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content { padding: 80px 64px; }
+
+.hero-eyebrow {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 24px;
+}
+
+.hero-title {
+  margin-bottom: 24px;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: var(--color-muted);
+  margin-bottom: 40px;
+  max-width: 480px;
+}
+
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+
+/* =====================================================
+   BOUTONS
+   ===================================================== */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: var(--radius);
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--color-accent);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn-ghost:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+/* =====================================================
+   SECTIONS
+   ===================================================== */
+.section { padding: 100px 0; }
+
+.section-header { margin-bottom: 60px; max-width: 700px; }
+.section-header.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+/* =====================================================
+   PLATS DU JOUR (modifiable via CMS)
+   ===================================================== */
+.section-plats-jour { background: white; }
+
+.plats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+.plat-card {
+  background: var(--color-bg);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 400ms ease-out;
+}
+
+.plat-card:hover { transform: translateY(-4px); }
+
+.plat-card-image {
+  width: 100%;
+  height: 240px;
+  background: var(--color-border);
+  background-size: cover;
+  background-position: center;
+}
+
+.plat-card-content { padding: 24px; }
+
+.plat-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.plat-card p {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.plat-card .prix {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  font-family: var(--font-serif);
+}
+
+/* =====================================================
+   HISTOIRE
+   ===================================================== */
+.section-histoire { background: var(--color-primary); color: white; }
+
+.section-histoire h2 { color: white; }
+
+.section-histoire p {
+  color: rgba(255,255,255,0.8);
+  font-size: 1.05rem;
+  margin-bottom: 16px;
+}
+
+.histoire-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.histoire-image {
+  height: 480px;
+  background-image: url('https://images.unsplash.com/photo-1466978913421-e0e0fe0ed0e1?w=800&q=80');
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius);
+}
+
+/* =====================================================
+   INFOS PRATIQUES
+   ===================================================== */
+.infos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.info-card {
+  padding: 32px;
+  background: white;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.info-card h3 {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 16px;
+}
+
+.info-card p, .info-card ul {
+  color: var(--color-text);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.info-card ul { list-style: none; }
+
+.phone-link {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+/* =====================================================
+   PAGE CARTE
+   ===================================================== */
+.page-header {
+  padding: 80px 0;
+  text-align: center;
+  background: white;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.categorie-section { margin-bottom: 80px; }
+
+.categorie-titre {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--color-primary);
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-accent);
+}
+
+.plat-ligne {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 20px 0;
+  border-bottom: 1px dashed var(--color-border);
+  gap: 24px;
+}
+
+.plat-info { flex: 1; }
+
+.plat-nom {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 4px;
+}
+
+.plat-description {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.plat-prix {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+.footer {
+  background: var(--color-primary);
+  color: rgba(255,255,255,0.8);
+  padding: 40px 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.footer a { color: var(--color-accent); }
+
+.footer-small { margin-top: 8px; font-size: 0.8rem; opacity: 0.7; }
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+@media (max-width: 968px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-image { min-height: 320px; }
+  .hero-content { padding: 48px 24px; }
+  .histoire-grid { grid-template-columns: 1fr; gap: 32px; }
+  .histoire-image { height: 320px; }
+  .infos-grid { grid-template-columns: 1fr; }
+  .nav { display: none; }
+  .section { padding: 64px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

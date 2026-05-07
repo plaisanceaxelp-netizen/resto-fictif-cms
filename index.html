@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- ============================================ -->
+  <!-- ZONE VERROUILLÉE : SEO / GEO                 -->
+  <!-- Le client n'y touche JAMAIS                  -->
+  <!-- ============================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Phare des Rades — Restaurant poissons & fruits de mer à Lorient</title>
+  <meta name="description" content="Restaurant de poissons et fruits de mer au cœur de Lorient. Cuisine bretonne, produits de la criée, terrasse vue port. Réservation au 02 97 XX XX XX.">
+
+  <!-- Schema.org : booste le référencement local Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Le Phare des Rades",
+    "image": "https://restaurant-test.netlify.app/images/hero.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 quai des Indes",
+      "addressLocality": "Lorient",
+      "postalCode": "56100",
+      "addressCountry": "FR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 47.7482,
+      "longitude": -3.3672
+    },
+    "telephone": "+33297000000",
+    "servesCuisine": ["Bretonne", "Poissons", "Fruits de mer"],
+    "priceRange": "€€"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- HEADER : VERROUILLÉ                          -->
+  <!-- ============================================ -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Le Phare des Rades</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Accueil</a>
+        <a href="carte.html" class="nav-link">La carte</a>
+        <a href="evenements.html" class="nav-link">Événements</a>
+        <a href="galerie.html" class="nav-link">Galerie</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <a href="tel:+33297000000" class="phone-btn">02 97 00 00 00</a>
+    </div>
+  </header>
+
+  <!-- ============================================ -->
+  <!-- HERO : VERROUILLÉ (structure et H1)          -->
+  <!-- ============================================ -->
+  <section class="hero">
+    <div class="hero-image"></div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Depuis 1987 — Lorient</span>
+      <h1 class="hero-title">La mer<br>dans l'assiette.</h1>
+      <p class="hero-subtitle">Restaurant de poissons et fruits de mer, en bord de port.</p>
+      <div class="hero-actions">
+        <a href="carte.html" class="btn btn-primary">Voir la carte</a>
+        <a href="contact.html" class="btn btn-ghost">Réserver une table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- PLATS DU JOUR : MODIFIABLE par le client     -->
+  <!-- via Decap CMS (contenu/plats-du-jour.json)   -->
+  <!-- ============================================ -->
+  <section class="section section-plats-jour">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Cette semaine</span>
+        <h2>Nos plats du jour</h2>
+        <p class="lead">Suggestions du chef, au gré de la criée et des saisons.</p>
+      </div>
+      <div id="plats-du-jour" class="plats-grid">
+        <!-- Le contenu sera injecté par script-cms.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- HISTOIRE : VERROUILLÉ                        -->
+  <!-- ============================================ -->
+  <section class="section section-histoire">
+    <div class="container histoire-grid">
+      <div class="histoire-text">
+        <span class="eyebrow">Notre maison</span>
+        <h2>Une cuisine sincère, une équipe ancrée.</h2>
+        <p>Trois générations se sont succédé derrière les fourneaux du Phare des Rades. Nous travaillons exclusivement avec les pêcheurs de la criée de Keroman, à 800 mètres d'ici.</p>
+        <p>Le menu change chaque semaine, parce que la mer n'attend pas.</p>
+      </div>
+      <div class="histoire-image"></div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- INFOS PRATIQUES : MODIFIABLE (horaires)      -->
+  <!-- ============================================ -->
+  <section class="section section-infos">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Infos pratiques</span>
+        <h2>Nous trouver</h2>
+      </div>
+      <div class="infos-grid">
+        <div class="info-card">
+          <h3>Adresse</h3>
+          <p>12 quai des Indes<br>56100 Lorient</p>
+        </div>
+        <div class="info-card">
+          <h3>Horaires</h3>
+          <ul id="horaires-list">
+            <!-- Injecté via CMS -->
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>Réservation</h3>
+          <p><a href="tel:+33297000000" class="phone-link" id="telephone-link">02 97 00 00 00</a></p>
+          <p><a href="mailto:contact@phare-rades.fr" id="email-link">contact@phare-rades.fr</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER : VERROUILLÉ                          -->
+  <!-- ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Le Phare des Rades — 12 quai des Indes, 56100 Lorient</p>
+      <p class="footer-small">Site créé par <a href="https://github.com/plaisanceaxelp-netizen">Axel Plaisance</a></p>
+    </div>
+  </footer>
+
+  <!-- Script qui charge le contenu modifiable depuis le CMS -->
+  <script src="js/cms-loader.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "telephone": "02 97 00 00 00",
+  "email": "contact@phare-rades.fr",
+  "horaires": [
+    { "jour": "Lundi", "midi": "Fermé", "soir": "Fermé" },
+    { "jour": "Mardi", "midi": "12h - 14h", "soir": "19h - 22h" },
+    { "jour": "Mercredi", "midi": "12h - 14h", "soir": "19h - 22h" },
+    { "jour": "Jeudi", "midi": "12h - 14h", "soir": "19h - 22h" },
+    { "jour": "Vendredi", "midi": "12h - 14h", "soir": "19h - 22h30" },
+    { "jour": "Samedi", "midi": "12h - 14h30", "soir": "19h - 22h30" },
+    { "jour": "Dimanche", "midi": "12h - 14h30", "soir": "Fermé" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "plats": [
+    { "categorie": "Entrées", "ordre": 1, "nom": "6 huîtres de Quiberon n°3", "description": "Au citron, vinaigre échalote", "prix": 16 },
+    { "categorie": "Entrées", "ordre": 2, "nom": "Tartare de dorade", "description": "Citron vert, coriandre, huile d'olive", "prix": 14 },
+    { "categorie": "Entrées", "ordre": 3, "nom": "Soupe de poissons maison", "description": "Croûtons, rouille, gruyère", "prix": 12 },
+    { "categorie": "Plats", "ordre": 1, "nom": "Sole meunière", "description": "Beurre noisette, pommes vapeur", "prix": 32 },
+    { "categorie": "Plats", "ordre": 2, "nom": "Cabillaud rôti", "description": "Risotto crémeux aux asperges", "prix": 26 },
+    { "categorie": "Plats", "ordre": 3, "nom": "Cotriade bretonne", "description": "Notre version revisitée du pot-au-feu de la mer", "prix": 24 },
+    { "categorie": "Plats", "ordre": 4, "nom": "Filet de Saint-Pierre", "description": "Sauce safranée, légumes du moment", "prix": 30 },
+    { "categorie": "Desserts", "ordre": 1, "nom": "Far breton aux pruneaux", "description": "Recette de la grand-mère, glace vanille", "prix": 8 },
+    { "categorie": "Desserts", "ordre": 2, "nom": "Kouign-amann tiède", "description": "Caramel beurre salé, glace fleur de sel", "prix": 9 },
+    { "categorie": "Desserts", "ordre": 3, "nom": "Tarte fine aux pommes", "description": "Pommes du verger breton, calvados", "prix": 8 },
+    { "categorie": "Boissons", "ordre": 1, "nom": "Cidre brut bouché", "description": "Domaine Manoir du Kinkiz, Quimper", "prix": 5 },
+    { "categorie": "Boissons", "ordre": 2, "nom": "Muscadet sur lie", "description": "Verre 12cl", "prix": 5 }
+  ]
+}

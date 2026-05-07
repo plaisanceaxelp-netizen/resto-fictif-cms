@@ -1,0 +1,91 @@
+# =====================================================
+# CONFIG DECAP CMS - Le Phare des Rades
+# Ce fichier définit EXACTEMENT ce que le client modifie
+# =====================================================
+
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+locale: 'fr'
+
+# Bouton "Voir le site"
+site_url: https://resto-fictif.netlify.app
+display_url: https://resto-fictif.netlify.app
+
+collections:
+
+  # -------------------------------------------------
+  # 1. INFOS DU RESTAURANT
+  # -------------------------------------------------
+  - name: "infos"
+    label: "Infos du restaurant"
+    files:
+      - file: "contenu/infos-resto.json"
+        label: "Coordonnées et horaires"
+        name: "infos-resto"
+        fields:
+          - { label: "Téléphone", name: "telephone", widget: "string" }
+          - { label: "Email", name: "email", widget: "string" }
+          - label: "Horaires"
+            name: "horaires"
+            widget: "list"
+            fields:
+              - { label: "Jour", name: "jour", widget: "string" }
+              - { label: "Midi (ex: 12h-14h ou Fermé)", name: "midi", widget: "string" }
+              - { label: "Soir (ex: 19h-22h ou Fermé)", name: "soir", widget: "string" }
+
+  # -------------------------------------------------
+  # 2. PLATS DU JOUR
+  # -------------------------------------------------
+  - name: "plats-du-jour"
+    label: "Plats du jour"
+    files:
+      - file: "contenu/plats-du-jour.json"
+        label: "Plats du jour de la semaine"
+        name: "plats-du-jour"
+        fields:
+          - label: "Plats"
+            name: "plats"
+            widget: "list"
+            min: 1
+            max: 6
+            fields:
+              - { label: "Nom du plat", name: "nom", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Prix (€)", name: "prix", widget: "number", value_type: "int" }
+              - label: "Photo"
+                name: "photo"
+                widget: "image"
+                required: false
+              - label: "Description de la photo (pour Google)"
+                name: "alt"
+                widget: "string"
+                hint: "Décris la photo en quelques mots. Important pour le référencement."
+                required: true
+
+  # -------------------------------------------------
+  # 3. CARTE COMPLÈTE
+  # -------------------------------------------------
+  - name: "carte"
+    label: "Carte du restaurant"
+    files:
+      - file: "contenu/carte-index.json"
+        label: "Tous les plats de la carte"
+        name: "carte"
+        fields:
+          - label: "Plats"
+            name: "plats"
+            widget: "list"
+            fields:
+              - label: "Catégorie"
+                name: "categorie"
+                widget: "select"
+                options: ["Entrées", "Plats", "Desserts", "Boissons"]
+              - { label: "Ordre dans la catégorie", name: "ordre", widget: "number", value_type: "int", hint: "1 = en premier" }
+              - { label: "Nom du plat", name: "nom", widget: "string" }
+              - { label: "Description", name: "description", widget: "string" }
+              - { label: "Prix (€)", name: "prix", widget: "number", value_type: "int" }
